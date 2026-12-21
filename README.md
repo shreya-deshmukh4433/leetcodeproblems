@@ -6,4 +6,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0007-reverse-integer](https://github.com/shreya-deshmukh4433/leetcodeproblems/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/shreya-deshmukh4433/leetcodeproblems/tree/master/0009-palindrome-number) |
+## Array
+|  |
+| ------- |
+| [0027-remove-element](https://github.com/shreya-deshmukh4433/leetcodeproblems/tree/master/0027-remove-element) |
+## Two Pointers
+|  |
+| ------- |
+| [0027-remove-element](https://github.com/shreya-deshmukh4433/leetcodeproblems/tree/master/0027-remove-element) |
 <!---LeetCode Topics End-->

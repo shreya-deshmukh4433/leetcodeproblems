@@ -28,4 +28,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/shreya-deshmukh4433/leetcodeproblems/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
+## String
+|  |
+| ------- |
+| [0058-length-of-last-word](https://github.com/shreya-deshmukh4433/leetcodeproblems/tree/master/0058-length-of-last-word) |
 <!---LeetCode Topics End-->
